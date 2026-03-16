@@ -1,0 +1,95 @@
+/* Footer.css */
+
+/* Footer background and text styling */
+.footer {
+    background-color: #1e3a8a; /* bg-blue-900 */
+    color: white;
+    padding: 2rem 1.5rem; /* py-8 px-6 */
+  }
+  
+  /* Footer container */
+  .footer-container {
+    max-width: 1280px; /* max-w-7xl */
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr; /* Default to single column */
+    gap: 1.5rem; /* gap-6 */
+  }
+  
+  @media (min-width: 768px) {
+    /* On medium screens and above, use 4 columns */
+    .footer-container {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+  
+  /* Footer section styling */
+  .footer-section {
+    margin-bottom: 1.5rem;
+  }
+  
+  /* Footer section heading */
+  .footer-heading {
+    font-weight: bold;
+    font-size: 1.125rem; /* text-lg */
+  }
+  
+  /* Footer list items */
+  .footer-list {
+    margin-top: 0.5rem;
+    list-style-type: none;
+    padding-left: 0;
+  }
+  
+  .footer-list li {
+    margin-bottom: 0.5rem;
+  }
+  
+  /* Footer text */
+  .footer-text {
+    font-size: 0.875rem; /* text-sm */
+  }
+  
+  /* Footer signup input and button */
+  .footer-signup {
+    display: flex;
+    margin-top: 1rem;
+  }
+  
+  .footer-input {
+    padding: 0.5rem;
+    width: 100%;
+    border-radius: 0.375rem; /* rounded-l-md */
+    border: 1px solid #ddd;
+    outline: none;
+  }
+  
+  .footer-submit-button {
+    background-color: white;
+    color: #1e3a8a; /* blue-900 */
+    padding: 0.5rem 1rem;
+    border-radius: 0.375rem; /* rounded-r-md */
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  /* Footer social media icons */
+  .footer-social-icons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+  
+  .footer-social-icon {
+    background-color: white;
+    color: #1e3a8a; /* blue-900 */
+    padding: 0.5rem;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .footer-social-icon:hover {
+    background-color: #e5e7eb; /* hover:bg-gray-200 */
+  }
+  

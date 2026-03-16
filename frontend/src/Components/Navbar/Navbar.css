@@ -1,0 +1,91 @@
+/* Header Style */
+.header {
+    height: 80px; /* Adjust the height to fit your design */
+    background-color: #f8f8f8;
+    position: fixed; /* Fixed position at the top */
+    top: 0; /* Stick to the top of the page */
+    left: 0; /* Ensure it starts from the left */
+    width: 100%; /* Full width */
+    z-index: 10; /* Make sure it's below the navbar */
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  /* Navbar Style */
+  .navbar {
+    background-color: white;
+    color: black;
+    padding: 1rem; /* p-4 */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    position: fixed; /* Fixed position below the header */
+    top: 1px; /* This makes the navbar appear below the header */
+    left: 0; /* Ensure it starts from the left */
+    width: 100%; /* Full width */
+    z-index: 20; /* Ensure navbar stays above content */
+  }
+  
+  /* Navbar Flex Container */
+  .navbar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1280px; /* Container width */
+    margin: 0 auto;
+  }
+  
+  /* Navbar List */
+  .navbar-list {
+    display: flex;
+    gap: 1.5rem; /* space-x-6 */
+  }
+  
+  /* Navbar Item */
+  .navbar-item {
+    position: relative;
+    cursor: pointer;
+  }
+  
+  /* Navbar Item Button */
+  .navbar-button {
+    font-weight: 600;
+    font-size: 1.125rem; /* text-lg */
+    transition: color 0.2s ease;
+  }
+  
+  .navbar-button:hover {
+    color: #3182ce; /* hover:text-blue-600 */
+  }
+  
+  /* Dropdown Menu */
+  .navbar-dropdown {
+    position: absolute;
+    left: 0;
+    margin-top: 0.5rem; /* mt-2 */
+    width: 16rem; /* w-64 */
+    background-color: white;
+    color: black;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 0.375rem; /* rounded-lg */
+    transition: all 0.1s ease;
+    z-index: 50;
+  }
+  
+  /* Dropdown Links */
+  .navbar-dropdown a {
+    display: block;
+    padding: 0.75rem 1.5rem; /* px-6 py-3 */
+    color: #4a5568; /* text-gray-700 */
+    transition: color 0.1s ease;
+  }
+  
+  .navbar-dropdown a:hover {
+    color: #3182ce; /* hover:text-blue-600 */
+  }
+  
+  /* Main Content (Optional) */
+  .content {
+    padding-top: 180px; /* Adjust to ensure content doesn't overlap with the navbar */
+  }
+  

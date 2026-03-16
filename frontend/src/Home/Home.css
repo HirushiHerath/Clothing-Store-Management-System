@@ -1,0 +1,141 @@
+/* src/Home/Home.css */
+
+/* Container for the home section */
+/* Home.css (or wherever you handle the layout styling) */
+
+/* Background Image Style */
+.background-image {
+ 
+  /* Replace with your image URL */
+    background-size: cover; /* Cover the entire background */
+    background-position: center; /* Center the background */
+    position: absolute;
+    top: 200px; /* Move the image down from the top */
+    left: 0;
+    width: 100%;
+    height: 100vh; /* Cover the full height of the viewport */
+    z-index: 1; /* Place it behind other elements */
+  }
+  
+  /* Additional styles for your header and navbar */
+  .header {
+    position: relative; /* Ensure the header stays on top */
+    z-index: 2; /* Keep it above the background image */
+  }
+  
+  .navbar {
+    position: relative; /* Keep navbar on top */
+    z-index: 3; /* Ensure navbar stays above the header and background */
+  }
+  
+.home-container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    padding: 0 20px;
+    overflow: hidden;
+  }
+  
+  /* Title and subtitle text */
+  .home-title {
+    font-size: 4rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5); /* Adding shadow for better readability */
+  }
+  
+  .home-subtitle {
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin-bottom: 40px;
+    text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.5);
+  }
+  
+  /* Opacity control slider container */
+  .opacity-control {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .opacity-control label {
+    font-size: 1rem;
+    color: white;
+    margin-bottom: 10px;
+  }
+  
+  .opacity-slider {
+    width: 200px;
+    cursor: pointer;
+  }
+  
+  /* Button container */
+  .home-button-container {
+    margin-top: 30px;
+  }
+  
+  .home-button {
+    padding: 15px 30px;
+    background-color: #0a12f3; /* Tomato color */
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+
+  
+  
+  /* Ensure the button is centered in mobile view */
+  @media (max-width: 768px) {
+    .home-title {
+      font-size: 3rem;
+    }
+  
+    .home-subtitle {
+      font-size: 1.2rem;
+    }
+  
+    .opacity-control {
+      top: 10px;
+      right: 10px;
+    }
+  
+    .home-button {
+      font-size: 1rem;
+      padding: 12px 24px;
+    }
+  }
+  
+  /* Fixing the header so that it stays stable */
+  header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000; /* Ensures it stays on top of other content */
+    background-color: #333; /* Background color for header */
+    padding: 20px 0;
+  }
+  
+  header .home-container {
+    margin-top: 80px; /* Ensure that content doesn't overlap the header */
+  }
+  
